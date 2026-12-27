@@ -8,7 +8,7 @@ SSOT for how the assistant runs this search. **Skills** = process, memory, gates
    Coach / evaluate / apply / source keep workspace SSOT (`plan.md`, the jobs DB `pipeline/jobs.db` via find.py / upsert.py / update_status.py, `profile/profile.yaml`, JD analysis, package folders). `jobs.md` and `active.md` are generated views (render.py); never hand-edit them. Prefer the skill sequence over inventing a parallel board.
 
 2. **Story wording → native lead**  
-   Scar → owned turn → one number → disagreeable lesson; spine vs depth; altitude. Storybank skill = coverage map, `stories/` + index, confirm-only, no invent — not mechanical STAR.
+   Scar, owned turn, one number, disagreeable lesson; spine vs depth; altitude. Storybank skill = coverage map from `interview-categories.yaml`, `stories/` + index, confirm-only, no invent, not mechanical STAR. Retrieval drills live in the interview skill.
 
 3. **Resume / cover → native lead**  
    Use the current user’s approved density, page target and cover format. Apply owns claim discipline, package paths and the submit gate.

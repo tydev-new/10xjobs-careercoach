@@ -1,0 +1,73 @@
+# Canonical interview and story coverage categories.
+# Shared by job-search-storybank and job-search-interview.
+# Generic labels only. No personal stories, names, employers, or outcomes.
+
+categories:
+  - id: conflict
+    label: Conflict and disagreement
+    description: Handling pushback from a peer, leader, or partner.
+    asked_as:
+      - Tell me about a time you disagreed with a teammate, manager, or partner.
+      - Describe a conflict at work and how you handled it.
+      - Give an example of pushback you received and what you did next.
+
+  - id: failure
+    label: Failure and mistakes
+    description: A real miss, what went wrong, and what you changed afterward.
+    asked_as:
+      - Tell me about a time you failed or made a mistake.
+      - Describe something that did not go as planned.
+      - What is a miss you owned, and what did you change after it?
+
+  - id: cross-functional
+    label: Cross-functional influence
+    description: Aligning teams or stakeholders you do not manage, including customer or GTM partners.
+    asked_as:
+      - Tell me about a time you influenced a team you did not manage.
+      - Describe how you aligned stakeholders with competing goals.
+      - Give an example of working across engineering, product, customer, or GTM partners.
+
+  - id: tradeoffs
+    label: Hard tradeoffs and prioritization
+    description: Saying no, narrowing scope, or choosing under resource limits.
+    asked_as:
+      - Tell me about a hard tradeoff you made.
+      - Describe a time you said no or cut scope.
+      - How did you prioritize when time, people, or budget were limited?
+
+  - id: ambiguity-pressure
+    label: Ambiguity, pivots, and pressure
+    description: Changing requirements, unclear goals, or high-stakes deadlines.
+    asked_as:
+      - Tell me about a time the goal or requirements changed midstream.
+      - Describe working through unclear goals or incomplete information.
+      - Give an example of delivering under a tight deadline or high pressure.
+
+  - id: execution-turnaround
+    label: Execution and turnaround
+    description: Delivering a measurable jump in results, quality, or speed from a messy baseline.
+    asked_as:
+      - Tell me about a time you turned around a struggling project or metric.
+      - Describe a delivery that improved speed, quality, or results.
+      - Give an example of taking a messy baseline and making it work.
+
+  - id: technical-depth
+    label: Technical or domain depth
+    description: A hard architecture, build, or craft decision. Also feeds technical deep-dive prep.
+    asked_as:
+      - Walk me through a hard technical or domain decision you made.
+      - Tell me about an architecture, build, or craft choice you owned.
+      - Describe a deep problem in your work and how you solved it.
+
+  - id: people-culture
+    label: People, coaching, and team culture
+    description: Mentoring, giving or receiving feedback, hiring or performance issues, and shaping how a team works.
+    asked_as:
+      - Tell me about a time you coached someone or gave hard feedback.
+      - Describe how you hired, developed, or handled a performance issue.
+      - Give an example of shaping how a team works.
+    level_notes: >-
+      For individual contributors, this often maps to mentoring, feedback, and
+      how they work with others. For managers and executives, prep sheets may
+      split this category into developing people and culture versus hiring and
+      underperformers.

@@ -25,6 +25,9 @@ become private once populated. `.gitignore` alone is not a publication boundary.
   The user approves a new fact by saying it, or by confirming an extracted one
   through intake. Approval of a claim is not approval to send or submit. Only a
   claim with status approved counts as proof.
+- `workspace/job-search/interview-categories.yaml`: the shared coverage categories
+  for storybank and interview prep. Keep the eight bundled categories unless the
+  private search needs a deliberate edit. This file holds generic labels only.
 - `workspace/job-apps/base-resumes/*/resume-native.md` and `_shared/*`: claim-backed
   base documents, dates/headers, publications and optional sections. Keep all role
   dates/contact/header facts consistent with the approved profile.
